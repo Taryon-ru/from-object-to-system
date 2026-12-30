@@ -5,7 +5,7 @@
 
 [📖 Читать книгу онлайн (так удобно)](https://taryon-ru.github.io/from-object-to-system/)
 
-[📖 От объекта к контексту (draft)](https://taryon-ru.github.io/from-object-to-context/)
+[📖 От объекта к контексту (draft, текст редактируется по мере разработки)](https://taryon-ru.github.io/from-object-to-context/)
 
 Для тех, кто хочет заглянуть под капот — [KContext Service](https://github.com/Taryon-ru/KContext-Service/tree/main).
 
